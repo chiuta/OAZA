@@ -62,7 +62,7 @@ Lade `index.html` herunter und öffne sie in einem Browser. Katalog, Filtern und
 
 ## Lizenz
 
-MIT — siehe die Datei LICENSE.
+Apache-2.0 — siehe die Datei LICENSE.
 
 ## Autor
 

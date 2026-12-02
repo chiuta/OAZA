@@ -62,7 +62,7 @@ Transfira `index.html` e abra-o num navegador. O catálogo, a filtragem e a edi�
 
 ## Licença
 
-MIT — veja o ficheiro LICENSE.
+Apache-2.0 — veja o ficheiro LICENSE.
 
 ## Autor
 

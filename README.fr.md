@@ -62,7 +62,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur. Le catalogue, le fil
 
 ## Licence
 
-MIT — voir le fichier LICENSE.
+Apache-2.0 — voir le fichier LICENSE.
 
 ## Auteur
 
