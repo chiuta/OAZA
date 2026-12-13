@@ -1,5 +1,9 @@
 # Jurnal de modificări
 
+## Nelansat
+
+- Filtru: Esc golește filtrul, Enter deschide primul rezultat vizibil (tastatură); test `tests/filter-keys.test.mjs`. Notă: copiile salvate („coace”) refolosesc coaja Q, care nu a fost regenerată.
+
 ## 2.1.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml; descrierea paginii adusă la 110–160 de caractere unde era cazul.
