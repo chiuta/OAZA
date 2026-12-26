@@ -2,7 +2,7 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
-**Versiune:** 2.1.5 · **Ultima actualizare:** 2026-12-13
+**Versiune:** 2.2.0 · **Ultima actualizare:** 2026-12-26
 
 **Stare:** stabilă (2.0.1). Lista a fost verificată de autor la 16 iunie 2026 și poate fi depășită; această recenzie nu a reverificat serviciile.
 
