@@ -2,7 +2,7 @@
   "schema": 1,
   "slug": "oaza",
   "name": "OAZĂ — servicii online dăruite, fără cont",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "updated": "2026-12-27",
   "description": "OAZĂ: catalog de peste 300 de servicii web gratuite, alese pentru că pot fi folosite fără cont. Un singur fișier HTML, fără telemetrie, editabil și partajabil.",
   "egress": [],
@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 1380148,
-  "sha256": "8b85eab08de6f5136c9ca9812c482c4d013e8a33102f245bb6d09fcd5f6a76b5",
+  "sizeBytes": 2253779,
+  "sha256": "a8062680d3e36382c40d2eb79b8806673e1892fc5501719fe3912289cd642af9",
   "csp": {
     "present": true,
     "directives": {
@@ -68,7 +68,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.4",
+    "version": "1.8.5",
     "modules": [
       "core",
       "store",
